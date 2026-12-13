@@ -1,0 +1,22 @@
+{
+  "Name": "Top-Down Effects of Labels on Object Recognition: A Replication of Boutonnet and Lupyan (2015)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Josh de Leeuw"
+  ],
+  "HowToAcknowledge": "de Leeuw (2021), https://doi.org/10.1525/collabra.29763",
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.7910/DVN/SWL4YQ",
+      "Version": "2.0"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "swl4yq_csv_derivative.py",
+      "Description": "Converted deposited averaged ERP TSV tables to BrainVision float32; no signal processing was added."
+    }
+  ]
+}

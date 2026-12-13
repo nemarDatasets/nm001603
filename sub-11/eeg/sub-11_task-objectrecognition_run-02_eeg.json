@@ -1,0 +1,10 @@
+{
+  "TaskName": "objectrecognition",
+  "SamplingFrequency": 1000,
+  "EEGChannelCount": 17,
+  "EEGReference": "average reference (source processing)",
+  "RecordingType": "epoched",
+  "Manufacturer": "Electrical Geodesics Inc.",
+  "ManufacturersModelName": "Net Amps 400",
+  "PowerLineFrequency": "n/a"
+}

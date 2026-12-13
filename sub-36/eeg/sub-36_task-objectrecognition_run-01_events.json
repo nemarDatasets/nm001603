@@ -1,0 +1,8 @@
+{
+  "trial_type": {
+    "Description": "Source-table condition",
+    "Levels": {
+      "match_label": "match image/audio relation; label cue"
+    }
+  }
+}
