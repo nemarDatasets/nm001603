@@ -1,1 +1,4 @@
+1.0.1 2026-12-15
+  - Verified BIDS metadata and updated CHANGES date for publication.
+
 1.0.0 2026-12-13 Converted Dataverse v2.0 deposited averaged ERP TSV tables to BIDS BrainVision derivative.

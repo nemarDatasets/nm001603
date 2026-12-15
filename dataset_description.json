@@ -18,5 +18,6 @@
       "Name": "swl4yq_csv_derivative.py",
       "Description": "Converted deposited averaged ERP TSV tables to BrainVision float32; no signal processing was added."
     }
-  ]
+  ],
+  "Version": "1.0.1"
 }
