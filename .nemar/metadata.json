@@ -1,9 +1,34 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Top-Down Effects of Labels on Object Recognition: A Replication of Boutonnet and Lupyan (2015)",
+  "description": "A derivative EEG dataset of subject-level averaged event-related potentials from a replication of Boutonnet and Lupyan (2015) on top-down effects of labels on object recognition. It includes 35 participants with four 700-ms epochs per participant, covering match/non-match and label/sound conditions, recorded on 17 monitored EGI sensors. The deposited averaged tables were converted to BrainVision format without additional signal processing.",
+  "methods_description": "EEG was acquired with a 128-electrode EGI net at 1,000 samples/s. Source processing included artifact rejection, bad-channel replacement, average re-referencing, and baseline correction. Epochs span -100 to 599 ms relative to image onset. Conversion only wrote the deposited averaged values as BrainVision binary_float32.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Josh de Leeuw": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "object recognition"
+    },
+    {
+      "term": "language labels"
+    },
+    {
+      "term": "top-down effects"
+    },
+    {
+      "term": "replication"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/SWL4YQ",
@@ -26,14 +51,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Top-Down Effects of Labels on Object Recognition: A Replication of Boutonnet and Lupyan (2015)",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.44 MB (281 files)"
   ],
@@ -44,27 +66,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A derivative EEG dataset of subject-level averaged event-related potentials from a replication of Boutonnet and Lupyan (2015) on top-down effects of labels on object recognition. It contains 35 participants, each with four 700-ms epochs (match/non-match crossed with label/sound cues) at 1,000 Hz. The data were converted from deposited ERP tables to BrainVision float32 format without further signal processing.",
-  "methods_description": "In the source study, EEG was acquired with a 128-electrode EGI net at 1,000 samples/s. Source processing included artifact rejection, bad-channel replacement, average re-referencing, and baseline correction. The deposited averaged tables retain 17 monitored sensors. Epochs span -100 to 599 ms relative to image onset.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "object recognition"
-    },
-    {
-      "term": "labels"
-    },
-    {
-      "term": "replication"
-    },
-    {
-      "term": "top-down processing"
-    }
-  ],
-  "source_hash": "c5d7da7308a24091bdfc3f6f184323342cddbbb39ed9f2aeda1fca0a74eec999"
+  "source_hash": "98c15303d1a2139f8c583936e35c7c39a8ce2f5cf3173d5fbee41bf11a49418e"
 }
