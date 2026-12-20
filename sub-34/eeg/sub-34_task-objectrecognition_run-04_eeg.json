@@ -6,5 +6,11 @@
   "RecordingType": "epoched",
   "Manufacturer": "Electrical Geodesics Inc.",
   "ManufacturersModelName": "Net Amps 400",
-  "PowerLineFrequency": "n/a"
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": {
+    "NetStation 5.4": {
+      "HighPassFilterHz": 0.1,
+      "LowPassFilterHz": 30
+    }
+  }
 }

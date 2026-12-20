@@ -1,4 +1,10 @@
-1.0.1 2026-12-15
+1.0.2	2026-12-20
+  - Replaced the abridged LICENSE with the official NEMAR CC0-1.0 text.
+  - Rewrote README with participant, session, recording, channel, sampling-rate and license counts, and a directory layout that matches the tree.
+  - Bumped Version in dataset_description.json to 1.0.2.
+
+1.0.1	2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
 
-1.0.0 2026-12-13 Converted Dataverse v2.0 deposited averaged ERP TSV tables to BIDS BrainVision derivative.
+1.0.0	2026-12-13
+  - Converted Dataverse v2.0 deposited averaged ERP TSV tables to BIDS BrainVision derivative.
