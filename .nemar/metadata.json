@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Top-Down Effects of Labels on Object Recognition: A Replication of Boutonnet and Lupyan (2015)",
-  "description": "A derivative EEG dataset of subject-level averaged event-related potentials from a replication of Boutonnet and Lupyan (2015) on top-down effects of labels on object recognition. It includes 35 participants with four 700-ms epochs per participant, covering match/non-match and label/sound conditions, recorded on 17 monitored EGI sensors. The deposited averaged tables were converted to BrainVision format without additional signal processing.",
-  "methods_description": "EEG was acquired with a 128-electrode EGI net at 1,000 samples/s. Source processing included artifact rejection, bad-channel replacement, average re-referencing, and baseline correction. Epochs span -100 to 599 ms relative to image onset. Conversion only wrote the deposited averaged values as BrainVision binary_float32.",
+  "description": "A derivative EEG dataset of subject-level averaged ERP data from a replication of Boutonnet and Lupyan (2015) on top-down effects of labels on object recognition. It contains 35 participants, each with four 700-ms epochs (match/label, match/sound, non-match/label, non-match/sound) at 17 EGI sensors. The deposited averaged tables were converted to BIDS with BrainVision float32 files and no added signal processing.",
+  "methods_description": "EEG was acquired with a 128-electrode EGI net at 1,000 samples/s. Source processing in NetStation 5.4 included 0.1-30 Hz bandpass filtering, artifact rejection, bad-channel replacement, average re-referencing, and baseline correction. The deposited averaged ERP tables retain 17 monitored sensors and cover epochs from -100 to 599 ms relative to image onset.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,13 +20,13 @@
       "term": "object recognition"
     },
     {
-      "term": "language labels"
-    },
-    {
-      "term": "top-down effects"
+      "term": "label-feedback effects"
     },
     {
       "term": "replication"
+    },
+    {
+      "term": "top-down processing"
     }
   ],
   "related_identifiers": [
@@ -66,5 +66,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "98c15303d1a2139f8c583936e35c7c39a8ce2f5cf3173d5fbee41bf11a49418e"
+  "source_hash": "e17638c5dd4d2ec7e4c816767921af70734534fcfc681e373081c778da52e42d"
 }
