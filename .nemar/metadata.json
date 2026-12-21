@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Top-Down Effects of Labels on Object Recognition: A Replication of Boutonnet and Lupyan (2015)",
-  "description": "A derivative EEG dataset of subject-level averaged ERP data from a replication of Boutonnet and Lupyan (2015) on top-down effects of labels on object recognition. It contains 35 participants, each with four 700-ms epochs (match/label, match/sound, non-match/label, non-match/sound) at 17 EGI sensors. The deposited averaged tables were converted to BIDS with BrainVision float32 files and no added signal processing.",
-  "methods_description": "EEG was acquired with a 128-electrode EGI net at 1,000 samples/s. Source processing in NetStation 5.4 included 0.1-30 Hz bandpass filtering, artifact rejection, bad-channel replacement, average re-referencing, and baseline correction. The deposited averaged ERP tables retain 17 monitored sensors and cover epochs from -100 to 599 ms relative to image onset.",
+  "description": "A derivative EEG dataset containing subject-level averaged event-related potentials from a replication of Boutonnet and Lupyan (2015) on top-down effects of labels versus sounds on object recognition. It comprises 35 participants with four conditions each (match/non-match crossed with label/sound), recorded with 17 retained EGI sensors in 700-ms epochs. The data were converted from a Dataverse deposit to BrainVision format without additional signal processing.",
+  "methods_description": "EEG was acquired with a 128-electrode EGI net at 1,000 samples/s. Source processing in NetStation 5.4 included 0.1-30 Hz bandpass filtering, artifact rejection, bad-channel replacement, average re-referencing, and baseline correction. Averaged ERP tables for 17 sensors were converted to BrainVision binary_float32 epochs spanning -100 to 599 ms relative to image onset.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,13 +20,13 @@
       "term": "object recognition"
     },
     {
-      "term": "label-feedback effects"
+      "term": "language labels"
+    },
+    {
+      "term": "top-down effects"
     },
     {
       "term": "replication"
-    },
-    {
-      "term": "top-down processing"
     }
   ],
   "related_identifiers": [
@@ -48,7 +48,7 @@
     {
       "identifier": "10.1525/collabra.29763",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -62,9 +62,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "e17638c5dd4d2ec7e4c816767921af70734534fcfc681e373081c778da52e42d"
+  "source_hash": "fb175ed33dbae22b3ce27781f46f9aed9fde0bcde00856a929a950a6166319a0"
 }
