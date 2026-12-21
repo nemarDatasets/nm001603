@@ -22,5 +22,6 @@
   "Version": "1.0.2",
   "EthicsApprovals": [
     "Human-subjects protocol reviewed and approved by the Vassar College Institutional Review Board (IRB), with informed consent obtained from all participants (de Leeuw et al., 2021, Collabra: Psychology 7(1):29763, https://doi.org/10.1525/collabra.29763)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001603"
 }
